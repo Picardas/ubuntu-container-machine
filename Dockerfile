@@ -1,6 +1,7 @@
 FROM ubuntu:latest
 
 ENV container=container
+ENV LANG=C.UTF-8
 
 RUN apt-get update && \
     apt-get install -y \
@@ -35,3 +36,6 @@ RUN systemctl enable ssh.service
 RUN sed -i -e 's/^AcceptEnv LANG LC_\*$/#AcceptEnv LANG LC_*/' /etc/ssh/sshd_config
 
 RUN printf 'SetEnv SSH_AUTH_SOCK=/var/host-services/ssh-auth.sock\n' > /etc/ssh/sshd_config.d/10-host-agent.conf
+
+# locale for SSH and login sessions (read by pam_env)
+RUN printf 'LANG=C.UTF-8\n' > /etc/default/locale
