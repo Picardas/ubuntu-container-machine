@@ -52,7 +52,7 @@ chmod 600 ~/.ssh/authorized_keys
 
 ```bash
 container machine stop ubuntu
-container machine rm ubuntu        # deletes the machine's storage, including /home/<you>
+container machine rm ubuntu
 ```
 
 ## Delete all Apple container containers/images/volumes
