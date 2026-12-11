@@ -5,14 +5,14 @@ My custom Apple container machine Ubuntu image with systemd init system, git and
 ## Build
 
 Push to `main` (or run the workflow).
-Image: `ghcr.io/picardas/ubuntu-machine:latest`.
+Image: `ghcr.io/<username>/ubuntu-machine:latest`.
 For private repositories: `container registry login ghcr.io -u <username>`.
 
 ## Create and enter
 
 ```bash
 container system start
-container machine create ghcr.io/<username>/ubuntu-machine:latest --name ubuntu
+container machine create ghcr.io/picardas/ubuntu-machine:latest --name ubuntu
 ```
 
 To set as the default and run
