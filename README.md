@@ -42,7 +42,10 @@ Host ubuntu
 
 ```bash
 ssh-keygen -t ed25519 -N "" -f ~/.ssh/id_ed25519_dev -C "ContainerMachine"
+```
+
 # inside the machine:
+```bash
 mkdir -p ~/.ssh && chmod 700 ~/.ssh
 cat /Users/<macuser>/.ssh/id_ed25519_dev.pub >> ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
